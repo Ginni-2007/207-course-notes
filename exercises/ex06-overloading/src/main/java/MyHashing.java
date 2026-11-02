@@ -53,7 +53,6 @@ public class MyHashing {
    * @return (previous seed + value) % MODULO
    */
   public int hash(char value) {
-    // TODO
     int prev = this.seed;
     this.seed = value;
     return (prev + value)% MODULO;
@@ -68,7 +67,6 @@ public class MyHashing {
    * @return the sum of the characters' numeric codes
    */
   public static int hash(String value) {
-    // TODO: String.toCharArray() may help.
     int sum = 0;
     for (char c: value.toCharArray()){
       sum += c;
